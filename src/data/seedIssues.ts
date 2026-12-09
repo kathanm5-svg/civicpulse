@@ -1,0 +1,137 @@
+import { CivicIssue } from '../types';
+
+function hoursAgo(hours: number): string {
+  return new Date(Date.now() - hours * 3_600_000).toISOString();
+}
+
+export const SEED_ISSUES: CivicIssue[] = [
+  {
+    id: 'CP-101',
+    title: 'Deep pothole near Oak St & 4th Ave bike merge',
+    description:
+      'Rainwater has eroded a 16-inch pothole right where cyclists merge into the right lane. Two commuters had flat tires this week.',
+    category: 'infrastructure',
+    severity: 5,
+    status: 'open',
+    upvotes: 18,
+    coords: { x: 245, y: 265 },
+    locationLabel: 'Oak St & 4th Ave',
+    reporterName: 'Maya L.',
+    createdAt: hoursAgo(92),
+  },
+  {
+    id: 'CP-102',
+    title: 'Three dark streetlights along Maple Park east trail',
+    description:
+      'Consecutive LED poles (#412–#414) have been out since Tuesday, leaving the evening dog-walking and commuter path pitch black after 5:30 PM.',
+    category: 'streetlights',
+    severity: 4,
+    status: 'in_progress',
+    upvotes: 14,
+    coords: { x: 615, y: 155 },
+    locationLabel: 'Maple Park East Trail',
+    reporterName: 'Devon R.',
+    createdAt: hoursAgo(64),
+  },
+  {
+    id: 'CP-103',
+    title: 'Missing flex-posts on Cedar Creek protected bike lane',
+    description:
+      'Delivery vans have been parking in the bike lane outside the grocery plaza because four safety bollards were knocked down.',
+    category: 'transit',
+    severity: 4,
+    status: 'open',
+    upvotes: 11,
+    coords: { x: 420, y: 395 },
+    locationLabel: 'Cedar Creek Bikeway & El Camino',
+    reporterName: 'Priya S.',
+    createdAt: hoursAgo(48),
+  },
+  {
+    id: 'CP-104',
+    title: 'Weekend grocery & pharmacy run for Oakview seniors',
+    description:
+      'Three mobility-limited neighbors on 2nd Ave need volunteers for Saturday morning grocery pickup and prescription drop-off.',
+    category: 'mutual_aid',
+    severity: 4,
+    status: 'open',
+    upvotes: 16,
+    coords: { x: 170, y: 145 },
+    locationLabel: 'Oakview Senior Apartments',
+    reporterName: 'Elena G.',
+    createdAt: hoursAgo(20),
+  },
+  {
+    id: 'CP-105',
+    title: 'Low-hanging broken oak limb over playground swings',
+    description:
+      'After last night’s wind gusts, a heavy limb is cracked and resting over the north swing set. Caution tape is up, needs arborist removal.',
+    category: 'park_safety',
+    severity: 5,
+    status: 'open',
+    upvotes: 13,
+    coords: { x: 540, y: 120 },
+    locationLabel: 'Maple Park North Playground',
+    reporterName: 'Carlos M.',
+    createdAt: hoursAgo(14),
+  },
+  {
+    id: 'CP-106',
+    title: 'Community tool library seeking 2 extra leaf rakes',
+    description:
+      'Preparing for Sunday’s storm-drain clearing block party. Looking to borrow rakes and heavy-duty yard bags for 3 hours.',
+    category: 'mutual_aid',
+    severity: 2,
+    status: 'open',
+    upvotes: 7,
+    coords: { x: 355, y: 295 },
+    locationLabel: 'Midtown Civic Center',
+    reporterName: 'Samira K.',
+    createdAt: hoursAgo(30),
+  },
+  {
+    id: 'CP-107',
+    title: 'Crosswalk audio signal stuck muted at Lincoln Elementary',
+    description:
+      'The accessible pedestrian chirp button lights up visually, but audio feedback is silent during morning school drop-off.',
+    category: 'streetlights',
+    severity: 4,
+    status: 'resolved',
+    upvotes: 15,
+    coords: { x: 215, y: 105 },
+    locationLabel: 'Lincoln Elementary Crosswalk',
+    reporterName: 'Jordan T.',
+    createdAt: hoursAgo(120),
+    resolvedAt: hoursAgo(98),
+  },
+  {
+    id: 'CP-108',
+    title: 'Clogged storm drain flooding bus stop #14 curb',
+    description:
+      'Standing water forced riders to step into the street to board Route 22. Cleared by Public Works crew after 16 hours.',
+    category: 'infrastructure',
+    severity: 3,
+    status: 'resolved',
+    upvotes: 9,
+    coords: { x: 525, y: 420 },
+    locationLabel: 'Transit Stop #14 (South Ave)',
+    reporterName: 'Hannah W.',
+    createdAt: hoursAgo(86),
+    resolvedAt: hoursAgo(70),
+  },
+  {
+    id: 'CP-109',
+    title: 'Faded green bike box paint at Midtown intersection',
+    description:
+      'High-visibility bike box markings were refreshed by DOT overnight crew so turning cars leave space for cyclists.',
+    category: 'transit',
+    severity: 3,
+    status: 'resolved',
+    upvotes: 12,
+    coords: { x: 405, y: 255 },
+    locationLabel: 'Civic Square & 5th St',
+    reporterName: 'Liam C.',
+    createdAt: hoursAgo(144),
+    resolvedAt: hoursAgo(110),
+  },
+];
