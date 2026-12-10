@@ -1,4 +1,6 @@
 # CivicPulse — Neighborhood Micro-Issue & Community Resource Hub
+> **Live Demo:** https://civicpulse-pink.vercel.app
+
 
 > **Built for the Peninsula Innovation Hackathon** (`peninsula-innovation-hackathon.devpost.com`)
 
